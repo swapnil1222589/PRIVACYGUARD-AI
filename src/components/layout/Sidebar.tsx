@@ -50,7 +50,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
   const navItems = [
     { id: 'dashboard' as NavigationPage, label: 'Overview', icon: LayoutDashboard },
     {
-      id: 'sanitizer' as NavigationPage,
+      id: 'sanitizer' as NavigationPage, 
       label: 'Data Sanitizer',
       icon: FileLock2,
       badge: document ? `${analytics.totalDetected}` : undefined,
