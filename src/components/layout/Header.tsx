@@ -176,7 +176,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate, onOpenM
           )}
         </div>
 
-        {/* Center: Top Pill Navigation (Dashboard, Sanitizer, Findings, Alerts) */}
+        {/* Center: Top Pill Navigation (Dashboard, Sanitizers, Findings, Alerts) */}
         <div
           className={`hidden md:flex items-center rounded-full p-1 border shadow-inner ${
             isDark ? 'bg-[#181818] border-[#2A2A2A]' : 'bg-[#FAF9FF] border-[#E7E5EF]'
