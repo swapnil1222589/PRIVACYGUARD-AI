@@ -1,7 +1,7 @@
 import React, { createContext, useContext, useState, useMemo, useCallback, useRef } from 'react';
 import {
   DetectionResult,
-  DocumentState,
+  DocumentState, 
   PIICategory,
   RedactionMode,
   AnalyticsSummary,
