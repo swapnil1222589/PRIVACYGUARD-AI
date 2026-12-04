@@ -3,7 +3,7 @@ import {
   ShieldCheck,
   LayoutDashboard,
   FileLock2,
-  BarChart3,
+  BarChart3, 
   ShieldAlert,
   Terminal,
   Settings,
