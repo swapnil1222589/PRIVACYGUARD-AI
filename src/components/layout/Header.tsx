@@ -35,7 +35,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate, onOpenM
   const [showExportMenu, setShowExportMenu] = useState(false);
   const exportMenuRef = useRef<HTMLDivElement>(null);
 
-  // Close export menu on outside click
+  // Close export menu on outside clicks
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
       if (exportMenuRef.current && !exportMenuRef.current.contains(e.target as Node)) {
