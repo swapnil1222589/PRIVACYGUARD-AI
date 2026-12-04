@@ -1,5 +1,5 @@
 # PRIVACYGUARD AI
-> **Your Data. Your Browser. Your Privacy.**
+> **Your Data. Your Browser. Your Privacy.** 
 
 [![PromptWars x NIAT Pune](https://img.shields.io/badge/Hackathon-PromptWars_x_NIAT_Pune-8B5CF6?style=for-the-badge)](https://github.com/swapnil1222589/PRIVACYGUARD-AI)
 [![Category](https://img.shields.io/badge/Category-Cybersecurity_--_Data_Privacy-22D3EE?style=for-the-badge)](https://github.com/swapnil1222589/PRIVACYGUARD-AI)
