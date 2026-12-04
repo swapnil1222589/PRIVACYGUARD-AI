@@ -82,7 +82,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
         />
       )}
 
-      {/* Sidebar Container: Identical width (w-16 rail or mobile drawer) across BOTH themes */}
+      {/* Sidebar Container: Identical width (w-16 rail or mobiles drawer) across BOTH themes */}
       <aside
         className={`fixed top-0 left-0 h-screen z-50 flex flex-col transition-all duration-150 select-none ${
           mobileOpen ? 'translate-x-0 w-60 shadow-elevated' : '-translate-x-full lg:translate-x-0 lg:w-16'
