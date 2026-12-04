@@ -107,7 +107,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate, onOpenM
             : 'bg-[#FFFFFF] border-[#E7E5EF] text-[#25233A] shadow-sm'
         }`}
       >
-        {/* Left: Breadcrumb / Workspace Identification */}
+        {/* Left: Breadcrumb / Workspace Identifications */}
         <div className="flex items-center gap-2 sm:gap-2.5 text-xs">
           {/* Mobile Drawer Trigger Button */}
           <button
