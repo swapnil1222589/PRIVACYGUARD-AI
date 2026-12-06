@@ -10,7 +10,7 @@ export function App() {
         <AppLayout />
       </SanitizerProvider>
     </ThemeProvider>
-  );
+  ); 
 }
 
 export default App;
