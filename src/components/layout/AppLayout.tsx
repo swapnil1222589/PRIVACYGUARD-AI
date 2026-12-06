@@ -30,7 +30,7 @@ export const AppLayout: React.FC = () => {
           exportSanitized();
         }
       }
-      // Close mobile drawer on Escape
+      // Close mobile drawer on Escape 
       if (e.key === 'Escape' && mobileOpen) {
         setMobileOpen(false);
       }
