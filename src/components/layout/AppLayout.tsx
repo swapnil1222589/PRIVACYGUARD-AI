@@ -23,7 +23,7 @@ export const AppLayout: React.FC = () => {
   // Keyboard shortcut listener 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      // Export shortcut: Ctrl+E or Cmd+E
+      // Export shortcut: Ctrl+E or Cmd+E 
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'e') {
         if (document) {
           e.preventDefault();
