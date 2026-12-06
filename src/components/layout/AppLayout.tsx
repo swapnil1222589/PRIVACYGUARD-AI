@@ -31,7 +31,7 @@ export const AppLayout: React.FC = () => {
         }
       }
       // Close mobile drawer on Escape 
-      if (e.key === 'Escape' && mobileOpen) {
+      if (e.key === 'Escape' && mobileOpen) { 
         setMobileOpen(false); 
       }
     };
