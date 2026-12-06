@@ -10,7 +10,7 @@ import { PrivacyAuditPage } from '../../pages/PrivacyAuditPage';
 import { PromptLogPage } from '../../pages/PromptLogPage'; 
 import { SettingsPage } from '../../pages/SettingsPage'; 
 import { AboutPage } from '../../pages/AboutPage';
-import { useSanitizer } from '../../context/SanitizerContext';
+import { useSanitizer } from '../../context/SanitizerContext'; 
 import { useTheme } from '../../context/ThemeContext';
 
 export const AppLayout: React.FC = () => {
