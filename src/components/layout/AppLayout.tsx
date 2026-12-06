@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Sidebar, NavigationPage } from './Sidebar';
 import { Header } from './Header';
-import { DashboardPage } from '../../pages/DashboardPage';
+import { DashboardPage } from '../../pages/DashboardPage'; 
 import { DataSanitizerPage } from '../../pages/DataSanitizerPage';
 import { FindingsPage } from '../../pages/FindingsPage';
 import { AlertsPage } from '../../pages/AlertsPage';
