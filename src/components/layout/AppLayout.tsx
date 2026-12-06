@@ -20,7 +20,7 @@ export const AppLayout: React.FC = () => {
   const { exportSanitized, document } = useSanitizer();
   const { isDark } = useTheme();
 
-  // Keyboard shortcut listener 
+  // Keyboard shortcut listener  
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       // Export shortcut: Ctrl+E or Cmd+E 
