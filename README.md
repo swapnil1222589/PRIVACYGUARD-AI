@@ -1,7 +1,7 @@
 # PRIVACYGUARD AI
 > **Your Data. Your Browser. Your Privacy.** 
 
-[![PromptWars x NIAT Pune](https://img.shields.io/badge/Hackathon-PromptWars_x_NIAT_Pune-8B5CF6?style=for-the-badge)](https://github.com/swapnil1222589/PRIVACYGUARD-AI)
+[![PromptWars x NIAT Pune](https://img.shields.io/badge/Hackathon-PromptWars_x_NIAT_Pune-8B5CF6?style=for-the-badge)](https://github.com/swapnil1222589/PRIVACYGUARD-AI) 
 [![Category](https://img.shields.io/badge/Category-Cybersecurity_--_Data_Privacy-22D3EE?style=for-the-badge)](https://github.com/swapnil1222589/PRIVACYGUARD-AI)
 [![Privacy Boundary](https://img.shields.io/badge/Privacy-Client--Side_Only-22C55E?style=for-the-badge)](https://github.com/swapnil1222589/PRIVACYGUARD-AI) 
 [![Tests](https://img.shields.io/badge/Tests-63_Passed-9333EA?style=for-the-badge)](https://github.com/swapnil1222589/PRIVACYGUARD-AI)
