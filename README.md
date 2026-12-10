@@ -9,7 +9,7 @@
 
 ---
 
-## 🛡️ Problem Statement
+## 🛡️ Problem Statement 
 Modern enterprises and developers frequently need to sanitize sensitive documents, system logs, customer support transcripts, and databases before feeding them to analytics platforms, third-party LLMs, or external service providers. 
 
 However, virtually all existing web-based sanitization tools transmit raw documents to external servers or cloud APIs for analysis. For compliance officers, cybersecurity engineers, and data privacy teams, this presents a severe vulnerability: **the very tool used to protect privacy exposes confidential data in transit and on third-party cloud infrastructure.**
