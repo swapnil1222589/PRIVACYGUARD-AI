@@ -28,7 +28,7 @@ However, virtually all existing web-based sanitization tools transmit raw docume
 
 ## 🎯 Key Features
  
-### 1. Independent Client-Side Detection Engine
+### 1. Independent Client-Side Detection Engine 
 - **Email Detection (RFC 5322):** Strict regex boundary matching with malformed email pattern rejection.
 - **Indian Mobile Numbers:** Identifies 10-digit mobile series [6-9] with support for `+91`, `91`, and `0` prefixes, hyphens, and spaces.
 - **IPv4 Address Validation:** Detects IPv4 candidates and verifies each octet independently within the range `[0, 255]`.
