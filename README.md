@@ -36,7 +36,7 @@ However, virtually all existing web-based sanitization tools transmit raw docume
 - **Aadhaar-Shaped Values:** 12-digit grouped sequences with rejection of repetitive digit strings (e.g., `0000 0000 0000`).
 - **Credit Card Candidates & Custom Luhn Validation:** Strict ISO/IEC 7812 modulo-10 checksum calculation. Categorizes candidates into **Luhn Valid** and **Luhn Invalid**, preventing arbitrary 16-digit sequences from false-positive verification.
 
-### 2. Tri-Mode Redaction Strategies
+### 2. Tri-Mode Redaction Strategies 
 - **Mode 1: Full Masking:** Replaces all active entities with `[REDACTED]`.
 - **Mode 2: Partial Masking:** Masks non-essential characters while retaining operational context (`r***@example.com`, `XXXXXX3210`, `XXXXX1234F`, `XXXX-XXXX-XXXX-1111`).
 - **Mode 3: Consistent Pseudonymization:** Deterministically maps identical values to uniform placeholders (`USER_01`, `PHONE_01`, `PAN_01`, `CARD_01`) across repeated occurrences, enabling data science analytics without exposing identities.
