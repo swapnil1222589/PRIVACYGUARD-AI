@@ -23,7 +23,7 @@ However, virtually all existing web-based sanitization tools transmit raw docume
 - **Zero Remote AI APIs:** Operates using deterministic, high-throughput TypeScript algorithms.
 - **Offline Usability:** Fully functional without an active internet connection once assets are loaded.
 - **Zero LocalStorage Persistence:** Volatile heap memory only; purged instantly on workspace reset or tab unload.
-
+ 
 ---
 
 ## 🎯 Key Features
