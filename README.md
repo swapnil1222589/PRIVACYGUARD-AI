@@ -17,7 +17,7 @@ However, virtually all existing web-based sanitization tools transmit raw docume
 ---
 
 ## ⚡ Product Overview
-**PrivacyGuard AI** is a privacy-first, browser-native data sanitization platform engineered like a commercial cybersecurity SaaS product. It detects, classifies, highlights, and redacts Personally Identifiable Information (PII) from raw text streams, `.txt` files, and `.csv` datasets **entirely within the user's browser runtime**.
+**PrivacyGuard AI** is a privacy-first, browser-native data sanitization platform engineered like a commercial cybersecurity SaaS product. It detects, classifies, highlights, and redacts Personally Identifiable Information (PII) from raw text streams, `.txt` files, and `.csv` datasets **entirely within the user's browser runtime**. 
 
 - **Zero Cloud Ingestion:** No document contents or tokens are ever transmitted across networks.
 - **Zero Remote AI APIs:** Operates using deterministic, high-throughput TypeScript algorithms.
