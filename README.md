@@ -34,7 +34,7 @@ However, virtually all existing web-based sanitization tools transmit raw docume
 - **IPv4 Address Validation:** Detects IPv4 candidates and verifies each octet independently within the range `[0, 255]`.
 - **Indian PAN Identifiers:** Structural verification of 10-character Income Tax Permanent Account Number syntax (`ABCDE1234F`).
 - **Aadhaar-Shaped Values:** 12-digit grouped sequences with rejection of repetitive digit strings (e.g., `0000 0000 0000`).
-- **Credit Card Candidates & Custom Luhn Validation:** Strict ISO/IEC 7812 modulo-10 checksum calculation. Categorizes candidates into **Luhn Valid** and **Luhn Invalid**, preventing arbitrary 16-digit sequences from false-positive verification. 
+- **Credit Card Candidates & Custom Luhn Validation:** Strict ISO/IEC 7812 modulo-10 checksum calculation. Categorizes candidates into **Luhn Valid** and **Luhn Invalid**, preventing arbitrary 16-digit sequences from false-positive verification.  
 
 ### 2. Tri-Mode Redaction Strategies 
 - **Mode 1: Full Masking:** Replaces all active entities with `[REDACTED]`.
